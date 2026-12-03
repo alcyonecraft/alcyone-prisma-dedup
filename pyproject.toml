@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alcyone-prisma-dedup"
+version = "0.1.0"
+description = "Zero-dependency CLI for deterministic RIS, BibTeX, and NBIB deduplication with PRISMA 2020 count audit trails."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "Alcyone", email = "alcyonecraft@users.noreply.github.com"}]
+keywords = [
+  "prisma-2020",
+  "systematic-review",
+  "meta-analysis",
+  "deduplication",
+  "ris",
+  "bibtex",
+  "nbib",
+  "reproducibility",
+  "cli",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Text Processing :: Indexing",
+]
+
+[project.scripts]
+alcyone-prisma-dedup = "alcyone_prisma_dedup.cli:main"
+
+[project.urls]
+Homepage = "https://alcyonecraft.github.io/tools.html"
+Repository = "https://github.com/alcyonecraft/alcyone-prisma-dedup"
+Issues = "https://github.com/alcyonecraft/alcyone-prisma-dedup/issues"
+"PRISMA 2020 Kit" = "https://alcyonecraft.gumroad.com/l/prisma2020-review-kit?utm_source=pypi&utm_medium=sidebar&utm_campaign=alcyone_prisma_dedup"
+"Complete Suite" = "https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=pypi&utm_medium=sidebar&utm_campaign=alcyone_prisma_dedup"
